@@ -62,4 +62,4 @@ Now your Bot is running and echoing each massage back and looks like:
 
 ***
 ## Files on GitHub
-https://github.com/MrCrunsh/CortanaSkillsLab/tree/master/startFiles
+https://github.com/MrCrunsh/CortanaSkillsLab/tree/master/EchoBotTemplate

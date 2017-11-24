@@ -31,7 +31,7 @@ Please keep your App-ID and App-Password in a seperate form. If you will lose th
 
 ![Register2-Button-Bot-Image](https://github.com/MrCrunsh/CortanaSkillsLab/blob/master/_images/bot7.png)
 
-Now klick button to get your App-Password and go by button back.
+Now click button to get your App-Password and go by button back.
 
 Now save this data into your .env file.
 
@@ -39,20 +39,20 @@ Now save this data into your .env file.
 
 ![Analytics-Bot-Image](https://github.com/MrCrunsh/CortanaSkillsLab/blob/master/_images/bot4.png)
 
-This Section is for enable Analytics for your bot via Azure Application Insights.
-Important: This feature you can only use, if you selected **_Create a new SDK bot hosted in Microsoft Azure_** on previous Site.
-We dont need this option, because our Bot will run on a Respberry Pi.
+This Section is to enable Analytics for your bot via Azure Application Insights.
+Important: This feature is only available when you selected **_Create a new SDK bot hosted in Microsoft Azure_** on previous site.
+We dont need this option, because our Bot runs on a Respberry Pi.
 
 ### Admin - Section
 
 ![Analytics-Bot-Image](https://github.com/MrCrunsh/CortanaSkillsLab/blob/master/_images/bot5.png)
 
 This Section is for enable Analytics for your bot via Azure Application Insights.
-Important: This feature you can only use, if you selected **_Create a new SDK bot hosted in Microsoft Azure_** on previous Site.
-We dont need this option, because our Bot will run on a Respberry Pi.
+Important: This feature is only available when you selected **_Create a new SDK bot hosted in Microsoft Azure_** on previous site.
+We dont need this option, because our Bot runs on a Respberry Pi.
 
 ## Register your bot 
-To register your bot with Microsoft and generate a new App ID and password, you must klick on the **_Create Microsoft App ID and password_** - Button in Configuration - Section
+To register your bot with Microsoft and generate a new App ID and password, you must click on the **_Create Microsoft App ID and password_** - Button in Configuration - Section
 
 
 ## Finish

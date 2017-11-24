@@ -4,11 +4,11 @@
 1. You have already successfully add Cortana channel to your Bot? ([Go to step](https://github.com/MrCrunsh/CortanaSkillsLab/wiki/Add-Cortana-Skill))
 
 ## Based on
-This section based on the [documentation](https://docs.microsoft.com/en-us/bot-framework/nodejs/bot-builder-nodejs-cortana-skill).
-Please vidit these site for more information or deeper learning.
+This section is based on the [documentation](https://docs.microsoft.com/en-us/bot-framework/nodejs/bot-builder-nodejs-cortana-skill).
+Please visit this site for more information or deeper learning.
 
 ## Adding speech to your bot
-You can add speech to your bot on two ways:
+You can add speech to your bot in two ways:
 
 ### First option:
 Use **session.say** method to speak to the user, in place of **session.send**.
@@ -20,7 +20,7 @@ Example:
     // Have Cortana read plain text
     session.say('This is the text that Cortana displays', 'This is the text that is spoken by Cortana.');
 
-The **inputHint** property helps indicate to Cortana whether your bot is expecting input. 
+The **inputHint** property helps Cortana to indicate whether your bot is expecting input. 
 If you're using a built-in prompt, this value is automatically set to the default of **expectingInput**.
 
     // Add an InputHint to let Cortana know to expect user input

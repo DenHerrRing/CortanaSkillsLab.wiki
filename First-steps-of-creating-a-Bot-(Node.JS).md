@@ -1,12 +1,12 @@
 ## Prerequisites
 **Note**: I assume that a Raspberry Pi is already set up and [Node.js](https://nodejs.org/en/) is installed.
-1. Create a folder for your bot.
-2. From a command prompt or terminal, navigate to the folder you just created.
+1. Create a directory for your bot.
+2. From a command prompt or terminal, navigate to the directory you just created.
 3. Run the following npm command:
 
     npm init
 
-Follow the prompt on the screen to enter information about your bot and npm will create a **package.json** file that contains the information you provided.
+Follow the prompt on the screen to enter information about your bot and npm creates a **package.json** file that contains the information you provided.
 
 
 ## Install the SDK and Restify

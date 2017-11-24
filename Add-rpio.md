@@ -16,7 +16,7 @@ To activate these changes run the following command
     npm install
 
 ## Basic commands
-Add at the header of your `app.js` file these requirement
+Add at the header of your `app.js` file this requirement
 
     var rpio = require('rpio');
 
@@ -37,4 +37,4 @@ The pin-number of writing pin is __12__
     rpio.open(12, rpio.OUTPUT, rpio.LOW);
 
 ## More information
-You can find here the [documentation](https://www.npmjs.com/package/rpio).
+Check out the [documentation](https://www.npmjs.com/package/rpio) of rpio.

@@ -34,7 +34,7 @@ Note: We set up in our `app.js` the port of our bot on 3978. So we must setup ou
 
 ![ngrok-terminal2-Image](https://github.com/MrCrunsh/CortanaSkillsLab/blob/master/_images/ngrok2.png)   
 
-+ **Session Status**: If you got any trouble, the session status will stay offline. So if you see that it is online, everthing works fine
++ **Session Status**: If you got any trouble, the session status stays offline. So if you see that it is online, everthing works fine
 + **Forwarding**: Here you can see your **messaging endpoint**. So fill it out on your [Bot-Dashboard](https://dev.botframework.com/bots). 
 
 **Note**: Do you remember? Look here: [Publish your Bot - Configuration](https://github.com/MrCrunsh/CortanaSkillsLab/wiki/Publish-your-Bot)

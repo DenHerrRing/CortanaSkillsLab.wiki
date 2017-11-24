@@ -1,9 +1,9 @@
 ## Let's put all stuff together
-Now we have a look on the app.js file of the CandyVendorBot.
+Now we have a look to the app.js file of the CandyVendorBot.
 
 ### Install Node Package Manager
 
-Run these commands as we learned in [Create a simple Node.JS Bot](First-steps-of-creating-a-Bot-(Node.JS)) - Part.
+Run these commands as we learned in [Create a simple Node.JS Bot](First-steps-of-creating-a-Bot-(Node.JS)) - part.
 
     npm install --save botbuilder
     npm install --save restify
@@ -11,7 +11,7 @@ Run these commands as we learned in [Create a simple Node.JS Bot](First-steps-of
     npm install --save rpio
 
 ### Requirements
-We need some requirements to run our Skill
+We need some requirements to run the skill
 
     require('dotenv').config();
     var restify = require('restify');
@@ -31,10 +31,10 @@ We need some requirements to run our Skill
         rpio.write(12, rpio.HIGH);
     }
 
-We set up the GPIO Pin 12. `rpio.msleep` is a delay in milliseconds. I wrote a funktion `giveCandy` to have a simple entriepoint to use these code on several points in these Bot.    
+We set up the GPIO Pin 12. `rpio.msleep` is a delay in milliseconds. I wrote a function `giveCandy` to have a simple entrypoint to use these code on several points in this Bot.    
 
 ### Restify Server
-We will need our Restify Server. We get it with these code:
+We need our Restify Server. We get it with this code:
 
     // Setup Restify Server
     var server = restify.createServer();
@@ -91,7 +91,7 @@ You see our `giveCandy()`-function after `session.endDialog`.
 
     `git clone https://github.com/MrCrunsh/CortanaSkillsLab.git`
 
-1. Change your Folder
+1. Change your directory
 
     `cd /CortanaSkillsLab/CandyVendorBot`
 

@@ -8,6 +8,7 @@
 
 
 ## Raspberry Pi
++ [Install Node.JS](Install-Node.JS)
 + [Add rpio](https://github.com/MrCrunsh/CortanaSkillsLab/wiki/Add-rpio)
 + [Ngrok](https://github.com/MrCrunsh/CortanaSkillsLab/wiki/Ngrok)
 + [Connect Gadgets to your Pi](https://github.com/MrCrunsh/CortanaSkillsLab/wiki/Connect-Gadgets-to-your-Pi)
